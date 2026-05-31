@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "last_stage": 0,
+  "best_score": 499,
+  "skin": "base",
+  "coins": 166,
+  "owned_skins": [
+    "base"
+  ],
+  "weapons": {},
+  "upgrades_applied": [],
+  "skill_points": 4,
+  "unlocked_skills": [
+    "w1"
+  ],
+  "ach_stats": {
+    "total_kills": 15,
+    "boss_kills": 0,
+    "tank_kills": 0,
+    "fast_kills": 15,
+    "ranged_kills": 0,
+    "lightning_kills": 0,
+    "hammer_kills": 0,
+    "phase14_clears": 0,
+    "stages_cleared": 0,
+    "phases_cleared": 0,
+    "max_stage": 0,
+    "no_damage_phases": 0,
+    "low_hp_clears": 0,
+    "total_coins_earned": 0,
+    "best_score": 0,
+    "skins_bought": 0,
+    "items_used": 0,
+    "max_weapon_types": 2,
+    "upgrades_chosen": 5,
+    "skills_unlocked": 0,
+    "max_level": 0,
+    "max_speed": 4,
+    "total_playtime_mins": 0.6445333333333289,
+    "death_saves_used": 0,
+    "best_combo": 5,
+    "daily_completions": 0,
+    "daily_best_score": 0,
+    "daily_mods_played": 0
+  },
+  "ach_unlocked": {
+    "combo_kills": 0
+  }
+}
